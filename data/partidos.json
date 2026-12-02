@@ -95,7 +95,17 @@
     "fecha": "2026-11-28T10:30",
     "sede": "Auditorio — Cancha 1",
     "local": "TIGRILLA SUPERIOR A",
-    "visita": ""
+    "visita": "",
+    "sets": [
+      [
+        25,
+        11
+      ],
+      [
+        25,
+        2
+      ]
+    ]
   },
   {
     "fase": "final",
