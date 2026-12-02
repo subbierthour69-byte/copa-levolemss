@@ -81,8 +81,8 @@
     "liga": "Femenil A",
     "fecha": "2026-11-28T10:00",
     "sede": "Auditorio — Cancha 1",
-    "local": "CBTIS 09",
-    "visita": "CECYTE A"
+    "local": "CECYTE A",
+    "visita": "CBTIS 09"
   },
   {
     "id": "ph35w1vi",
@@ -95,17 +95,7 @@
     "fecha": "2026-11-28T10:30",
     "sede": "Auditorio — Cancha 1",
     "local": "TIGRILLA SUPERIOR A",
-    "visita": "",
-    "sets": [
-      [
-        25,
-        11
-      ],
-      [
-        25,
-        2
-      ]
-    ]
+    "visita": ""
   },
   {
     "fase": "final",
