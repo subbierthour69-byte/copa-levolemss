@@ -106,7 +106,21 @@
     "local": "TIGRILLA SUPERIOR A",
     "visita": "CECYTE A",
     "id": "ppqlwjhm",
-    "liga": "Femenil A"
+    "liga": "Femenil A",
+    "sets": [
+      [
+        18,
+        25
+      ],
+      [
+        25,
+        14
+      ],
+      [
+        15,
+        6
+      ]
+    ]
   },
   {
     "id": "pznelvkm",
