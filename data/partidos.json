@@ -81,18 +81,8 @@
     "liga": "Femenil A",
     "fecha": "2026-11-28T10:00",
     "sede": "Auditorio — Cancha 1",
-    "local": "TEC DE CAMPECHE",
-    "visita": "CBTIS 09",
-    "sets": [
-      [
-        25,
-        22
-      ],
-      [
-        25,
-        21
-      ]
-    ]
+    "local": "",
+    "visita": ""
   },
   {
     "id": "ph35w1vi",
