@@ -2665,11 +2665,17 @@ function lugaresDePodio(liga) {
   const primero = cerrada ? ganador(final) : '';
   const segundo = cerrada ? (primero === final.local ? final.visita : final.local) : '';
 
+  /* El 3° se puede elegir en cualquier momento entre TODOS los equipos de la
+     liguilla (menos el 1° y el 2°). Los perdedores de semifinales van primero. */
   const candidatos = [];
-  if (equipos >= 4) ['S1', 'S2'].forEach(k => {
-    const q = m[k];
-    if (q && jugado(q) && q.local && q.visita) candidatos.push(ganador(q) === q.local ? q.visita : q.local);
-  });
+  const agrega = e => { if (e && e !== primero && e !== segundo && !candidatos.includes(e)) candidatos.push(e); };
+  if (equipos >= 4) {
+    ['S1', 'S2'].forEach(k => {
+      const q = m[k];
+      if (q && jugado(q) && q.local && q.visita) agrega(ganador(q) === q.local ? q.visita : q.local);
+    });
+    Object.values(m).forEach(q => { agrega(q.local); agrega(q.visita); });
+  }
   const guardado = (PODIO[liga.id] || {}).tercero || '';
   const tercero = candidatos.includes(guardado) ? guardado : '';
   return { equipos, primero, segundo, tercero, candidatos };
@@ -2719,8 +2725,8 @@ function pintaPodio() {
         <option value="">— elegir —</option>
         ${candidatos.map(c => `<option value="${esc(c)}" ${c === tercero ? 'selected' : ''}>${esc(c)}</option>`).join('')}
       </select>
-      <span class="text-white/60">(entre los que perdieron en semifinales)</span>` : `
-      <span class="text-white/60">podrás elegirlo cuando se jueguen las semifinales.</span>`}
+      <span class="text-white/60">(puedes elegir a cualquier equipo de la liguilla)</span>` : `
+      <span class="text-white/60">aún no hay equipos en la liguilla para elegir.</span>`}
     </div>` : '';
 
   const aviso3 = !admin && equipos >= 4 && !tercero && primero
