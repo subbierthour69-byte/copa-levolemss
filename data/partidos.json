@@ -82,7 +82,17 @@
     "fecha": "2026-11-28T10:00",
     "sede": "Auditorio — Cancha 1",
     "local": "TEC DE CAMPECHE",
-    "visita": "CBTIS 09"
+    "visita": "CBTIS 09",
+    "sets": [
+      [
+        25,
+        22
+      ],
+      [
+        25,
+        21
+      ]
+    ]
   },
   {
     "id": "ph35w1vi",
